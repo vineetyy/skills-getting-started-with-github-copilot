@@ -70,6 +70,70 @@ section h3 {
   color: #0066cc;
 }
 
+.participants {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-top: 1px solid #d1d9e6;
+  background-color: #f3f6ff;
+  border-radius: 0 0 5px 5px;
+}
+
+.participants strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #1a237e;
+  letter-spacing: 0.02em;
+}
+
+.participants ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.participants li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e3e9f5;
+}
+
+.participants li:last-child {
+  border-bottom: none;
+}
+
+.participant-delete {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  font-size: 1.1rem;
+  cursor: pointer;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.participant-delete:hover,
+.participant-delete:focus {
+  background-color: rgba(198, 40, 40, 0.12);
+  color: #b71c1c;
+  outline: none;
+}
+
+.no-participants {
+  margin: 0;
+  color: #6b7280;
+  font-style: italic;
+}
+
 .activity-card p {
   margin-bottom: 8px;
 }
